@@ -1,0 +1,21 @@
+{
+    "object": [
+        {
+            "mirror": "<path>/TestLocalMirrors/LocalMirrors/AEXML",
+            "original": "https://github.com/tadija/AEXML"
+        },
+        {
+            "mirror": "/<path>/TestLocalMirrors/LocalMirrors/analytics-ios",
+            "original": "https://github.com/segmentio/analytics-ios"
+        },
+        {
+            "mirror": "<path>/TestLocalMirrors/LocalMirrors/swift-argument-parser",
+            "original": "https://github.com/apple/swift-argument-parser"
+        },
+        {
+            "mirror": "<path>/TestLocalMirrors/LocalMirrors/swift-package-list",
+            "original": "https://github.com/FelixHerrmann/swift-package-list"
+        }
+    ],
+    "version": 1
+}

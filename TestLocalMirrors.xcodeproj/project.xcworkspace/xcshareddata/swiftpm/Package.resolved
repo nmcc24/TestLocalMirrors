@@ -1,0 +1,42 @@
+{
+  "originHash" : "7e1b589942a81651aa427ee5fbf71b7b9bc62038ebe88abd5c1ae1f2ce397b0d",
+  "pins" : [
+    {
+      "identity" : "aexml",
+      "kind" : "localSourceControl",
+      "location" : "https://github.com/tadija/AEXML",
+      "state" : {
+        "revision" : "db806756c989760b35108146381535aec231092b",
+        "version" : "4.7.0"
+      }
+    },
+    {
+      "identity" : "analytics-ios",
+      "kind" : "localSourceControl",
+      "location" : "https://github.com/segmentio/analytics-ios",
+      "state" : {
+        "revision" : "78423aaae2e48e32a07246850f37c76f3d34cb84",
+        "version" : "4.1.8"
+      }
+    },
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "localSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser",
+      "state" : {
+        "revision" : "cdd0ef3755280949551dc26dee5de9ddeda89f54",
+        "version" : "1.6.2"
+      }
+    },
+    {
+      "identity" : "swift-package-list",
+      "kind" : "localSourceControl",
+      "location" : "https://github.com/FelixHerrmann/swift-package-list",
+      "state" : {
+        "revision" : "22ef2a2b1b51b453be02ce2bd780753718e8893a",
+        "version" : "4.8.0"
+      }
+    }
+  ],
+  "version" : 3
+}
